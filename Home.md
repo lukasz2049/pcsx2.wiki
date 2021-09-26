@@ -1,0 +1,1 @@
+Fork of https://github.com/iMineLink/pcsx2/tree/gsdx-hw-fix-burnout-sky
